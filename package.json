@@ -1,0 +1,36 @@
+{
+  "name": "rashi-jain-portfolio",
+  "private": true,
+  "version": "0.0.0",
+  "description": "A Codemure concept project demonstrating an ink-spread light and dark theme transition.",
+  "license": "MIT",
+  "author": "Codemure",
+  "homepage": "https://www.codemure.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/codemure-official/ink-bleed-theme-changer.git"
+  },
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "sharp": "^0.35.6",
+    "typescript": "~7.0.2",
+    "vite": "^8.3.5",
+    "vite-plugin-singlefile": "^2.3.4"
+  },
+  "dependencies": {
+    "@fontsource-variable/fraunces": "^5.3.0",
+    "@fontsource-variable/inter": "^5.3.0",
+    "gsap": "^3.15.1",
+    "html2canvas": "^1.4.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  }
+}
